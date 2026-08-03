@@ -1,4 +1,4 @@
-# Breno Alves | Cibersegurança & Operações de SOC (Blue Team) 👋
+# Breno Alves | Cibersegurança (Blue Team) 👋
 
 Profissional focado em Defesa Cibernética, unindo um sólido *background* prático em infraestrutura de redes com a mentalidade analítica de segurança. Possuo vivência real na sustentação de ambientes críticos (como a resiliência de *core networks* e *backbones* físicos em eventos de grande porte) e aplico essa visão arquitetural para atuar na linha de frente da defesa cibernética.
 
