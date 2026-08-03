@@ -2,22 +2,22 @@
 
 Profissional focado em Defesa Cibernética, unindo um sólido *background* prático em infraestrutura de redes com a mentalidade analítica de segurança. Possuo vivência real na sustentação de ambientes críticos (como a resiliência de *core networks* e *backbones* físicos em eventos de grande porte) e aplico essa visão arquitetural para atuar na linha de frente da defesa cibernética.
 
-Atualmente focado na transição integral para Segurança de Redes (SOC/Blue Team)[cite: 1], estruturando este GitHub como meu laboratório de operações práticas e base de conhecimento contínuo.
+Atualmente focado na transição integral para Segurança de Redes (SOC/Blue Team), estruturando este GitHub como meu laboratório de operações práticas e base de conhecimento contínuo.
 
 ### 🛡️ Core Competencies (Alinhamento CSIRT)
-*   **Triagem e Resposta:** Categorização inicial de incidentes e resolução baseada na tríade CIA[cite: 1].
-*   **Análise de Ameaças:** Inspeção profunda de logs, documentação técnica e identificação de anomalias[cite: 1].
-*   **Infraestrutura e Segurança:** Gestão avançada de Firewalls (Fortinet/FortiGate), conceitos práticos de SIEM, SOAR, IDS/IPS e conformidade com a LGPD[cite: 1].
+*   **Triagem e Resposta:** Categorização inicial de incidentes e resolução baseada na tríade CIA.
+*   **Análise de Ameaças:** Inspeção profunda de logs, documentação técnica e identificação de anomalias.
+*   **Infraestrutura e Segurança:** Gestão avançada de Firewalls (Fortinet/FortiGate), conceitos práticos de SIEM, SOAR, IDS/IPS e conformidade com a LGPD.
 
 ### 🏆 Certificações Ativas
-*   **CompTIA Security+ (SY0-701)**[cite: 1]
-*   **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)**[cite: 1]
-*   **Google Cybersecurity Professional Certificate**[cite: 1]
-*   **Fortinet Certified Associate (NSE 1, 2 e 3)**[cite: 1]
+*   **CompTIA Security+ (SY0-701)**
+*   **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)**
+*   **Google Cybersecurity Professional Certificate**
+*   **Fortinet Certified Associate (NSE 1, 2 e 3)**
 
 ### 🛠️ Tech Stack & Ferramentas
-*   **Redes e Protocolos:** TCP/IP, DNS, VPN, segmentação VLAN, LACP e Spanning Tree Protocol (STP)[cite: 1].
-*   **Sistemas e Hardware:** Ambientes corporativos, configuração de switches, roteadores e access points de nível enterprise (Cisco, Mikrotik, HP)[cite: 1].
+*   **Redes e Protocolos:** TCP/IP, DNS, VPN, segmentação VLAN, LACP e Spanning Tree Protocol (STP).
+*   **Sistemas e Hardware:** Ambientes corporativos, configuração de switches, roteadores e access points de nível enterprise (Cisco, Mikrotik, HP).
 *   **Operações de Segurança:** Wazuh (SIEM), Shuffle (SOAR), EVE-NG (Virtualização e Topologias de Teste), Wireshark.
 *   **Linguagens:** Python (Automação de scripts para análise de dados e parsing de logs).
 
