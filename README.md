@@ -4,7 +4,7 @@ Profissional focado em Defesa Cibernética, unindo um sólido *background* prát
 
 Atualmente focado na transição integral para Segurança de Redes (SOC/Blue Team), estruturando este GitHub como meu laboratório de operações práticas e base de conhecimento contínuo.
 
-### 🛡️ Core Competencies (Alinhamento CSIRT)
+### 🛡️ Core Competencies 
 *   **Triagem e Resposta:** Categorização inicial de incidentes e resolução baseada na tríade CIA.
 *   **Análise de Ameaças:** Inspeção profunda de logs, documentação técnica e identificação de anomalias.
 *   **Infraestrutura e Segurança:** Gestão avançada de Firewalls (Fortinet/FortiGate), conceitos práticos de SIEM, SOAR, IDS/IPS e conformidade com a LGPD.
