@@ -1,5 +1,8 @@
-# Breno Alves | Cibersegurança (Blue Team) 
+# Breno Alves Tassotti | Cibersegurança (Blue Team)
 
+![Meu Banner](https://raw.githubusercontent.com/Bren04lv3s/Bren04lv3s/main/image.png)
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bren04lv3s&show_icons=true&theme=dark&hide_title=true&count_private=true)](https://github.com/Bren04lv3s)
 Profissional focado em Defesa Cibernética, unindo um sólido *background* prático em infraestrutura de redes com a mentalidade analítica de segurança. Possuo vivência real na sustentação de ambientes críticos (como a resiliência de *core networks* e *backbones* físicos em eventos de grande porte) e aplico essa visão arquitetural para atuar na linha de frente da defesa cibernética.
 
 Atualmente focado na transição integral para Segurança de Redes (SOC/Blue Team), estruturando este GitHub como meu laboratório de operações práticas e base de conhecimento contínuo.
